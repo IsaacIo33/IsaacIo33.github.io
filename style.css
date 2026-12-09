@@ -121,3 +121,7 @@ ul {
 .table p {
     max-width:60px;
 }
+
+img {
+max-width:100%;
+}
