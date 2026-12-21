@@ -20,15 +20,44 @@
 <body>
     <div class="scrollDownBtn" onclick="window.scrollTo({ top: window.scrollY + 820, behavior: 'smooth' })"><i class="fa-solid fa-angle-down"></i></div>
     <div class="scrollUpBtn" onclick="window.scrollTo({ top: window.scrollY - 820, behavior: 'smooth' })"><i class="fa-solid fa-angle-up"></i></div>
+<!-- Start of Navbar --> 
     <nav>
         <a href="index.html" style="text-decoration: none; margin-top: 0;">
-        <img src="logo.png" alt="AutoBrowser" height="55" draggable="false">
+        <img src="icon.png" alt="AutoBrowser" height="40" draggable="false">
         </a>
+
+        <div class="dropdown">
+        <a class="dropdown-top-link">Latest <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-bar-down" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1 3.5a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 0 1h-13a.5.5 0 0 1-.5-.5M8 6a.5.5 0 0 1 .5.5v5.793l2.146-2.147a.5.5 0 0 1 .708.708l-3 3a.5.5 0 0 1-.708 0l-3-3a.5.5 0 0 1 .708-.708L7.5 12.293V6.5A.5.5 0 0 1 8 6"/>
+</svg></a>
+            <div class="dropdown-content">
+        <a href="releases.html">Releases</a><br><br>
+        <a href="news.html">News</a><br><br>
+        <a href="https://github.com/IsaacIo33/AutoBrowser/discussions">Discussions</a>
+            </div>
+        </div>
+
+
+        <div class="dropdown">
+            <a class="dropdown-top-link">Pull Requests <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-bar-down" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1 3.5a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 0 1h-13a.5.5 0 0 1-.5-.5M8 6a.5.5 0 0 1 .5.5v5.793l2.146-2.147a.5.5 0 0 1 .708.708l-3 3a.5.5 0 0 1-.708 0l-3-3a.5.5 0 0 1 .708-.708L7.5 12.293V6.5A.5.5 0 0 1 8 6"/>
+</svg></a>
+        <div class="dropdown-content">
+            <a href="https://github.com/IsaacIo33/AutoBrowser/tree/main#rules">Rules</a><br><br>
+            <a href="https://github.com/IsaacIo33/AutoBrowser/blob/main/CONTRIBUTING.md">CONTRIBUTING</a><br><br>
+            <a href="https://github.com/IsaacIo33/AutoBrowser/compare">New Pull Request</a><br><br>
+            <a href="https://github.com/IsaacIo33/AutoBrowser/blob/main/LICENSE">LICENSE</a>
+        </div>
+        </div>
+
         <a href="features.html">Features</a>
-        <a href="releases.html">Releases</a>
-        <a href="news.html">News</a>
-        <a href="download.html">Download</a>
+        <a href="download.html" class="activeMenuLink">Download</a>
+
     </nav>
+<script src="app.js" defer></script>
+<!-- End of Navbar --> 
+
+
     <div class="screen" style="background-image: url(images/placidplace-earth-7821627_1920.jpg);">
         <br>
         <h1 style="font-size: 3rem;"><i>A</i>utoBrowser, The Faster more Powerful Web Browser</h1>
@@ -42,13 +71,6 @@
         <p>AutoBrowser has many useful Features including but not limited to Reading Mode, Extra Developer Tools and Brave as the default Search Engine</p>
         <!-- <button class="download" onclick="window.location.href='download.html'">Download NOW!</button> -->
     </div>
-    <div class="screen" style="background-image: url(images/code-1076536_1280.jpg);">
-        <br>
-        <h1 style="font-size: 3rem;">The Universal Browser</h1>
-        <p>Works great for Users and Web Developers alike with optional extra Developer Tools.</p>
-        <!-- <button class="download" onclick="window.location.href='download.html'">Download NOW!</button> -->
-
-    </div>
 
 <div class="screen">
         <h1 style="font-size: 3rem;">Why use <i>A</i>utoBrowser?</h1>
@@ -56,7 +78,7 @@
         <p>[✔️] = Contains the feature.</p>
         <p>[✖️] = DOES NOT Contain the feature.</p>
         <p>[➖] = Contains the feature in a limited/incomplete state.</p>
-</div>
+
 
 
         <div class="table">
@@ -164,8 +186,39 @@
                 <span>✖️</span> <!-- <span>Edge</span> -->
                 <span>✖️</span> <!-- <span>Safari</span> -->
             </div>
+            <div class="tableRow">
+                <p>Tools for language studying</p>
+                <span>✔️</span> <!-- <span>AutoBrowser</span> -->
+                <span>✖️</span> <!-- <span>Firefox</span> -->
+                <span>✖️</span> <!-- <span>Chrome</span> -->
+                <span>✖️</span> <!-- <span>Edge</span> -->
+                <span>✖️</span> <!-- <span>Safari</span> -->
+            </div>
+            <div class="tableRow">
+                <p>Protected tabs</p>
+                <span>✔️</span> <!-- <span>AutoBrowser</span> -->
+                <span>✖️</span> <!-- <span>Firefox</span> -->
+                <span>✖️</span> <!-- <span>Chrome</span> -->
+                <span>✖️</span> <!-- <span>Edge</span> -->
+                <span>✖️</span> <!-- <span>Safari</span> -->
+            </div>
+            <div class="tableRow">
+                <p>User Agent changing</p>
+                <span>✔️</span> <!-- <span>AutoBrowser</span> -->
+                <span>✖️</span> <!-- <span>Firefox</span> -->
+                <span>✖️</span> <!-- <span>Chrome</span> -->
+                <span>✖️</span> <!-- <span>Edge</span> -->
+                <span>✖️</span> <!-- <span>Safari</span> -->
+            </div>
         </div>
+</div>
 
+<div class="screen">
+    
+<h1>It's time to switch to <i>A</i>utoBrowser!</h1>
+
+        <button class="download" onclick="window.location.href='download.html'">Download it NOW!</button>
+<br>
 
 <br>
         <a href="privacypolicy.html" style="color: black;">Privacy Policy</a>
@@ -176,7 +229,14 @@
         <a href="https://github.com/IsaacIo33/AutoBrowser/pulls" style="color: black;">Pull Requests on GitHub</a>
         <a href="https://github.com/IsaacIo33/AutoBrowser/compare" style="color: black;">Open New Pull Request</a>
         <a href="https://raw.githubusercontent.com/IsaacIo33/AutoBrowser/refs/heads/main/LICENSE" style="color: black;">LICENSE</a>
-<br><br><br>
+        <br>
+        <span>✝ All Glory to God ✝</span>
+        <br><br><br>
+
+</div>
+
+
+
 
 
 </body>

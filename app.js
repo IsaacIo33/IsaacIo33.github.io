@@ -1,0 +1,16 @@
+let allScreenEls = document.querySelectorAll(".screen");
+
+
+
+document.addEventListener("scroll", () => {
+    setTimeout(() => {
+    for (let i = 0; i < allScreenEls.length; i++) {
+        let element = allScreenEls[i];
+        if (window.scrollY >= element.getBoundingClientRect().y){
+        element.style.opacity="100%";
+        }
+    }
+}, 500);
+});
+
+document.querySelector(".screen").style.opacity="100%";

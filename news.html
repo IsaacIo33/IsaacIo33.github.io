@@ -14,15 +14,61 @@
 <body>
     <div class="scrollDownBtn" onclick="window.scrollTo({ top: window.scrollY + 820, behavior: 'smooth' })"><i class="fa-solid fa-angle-down"></i></div>
     <div class="scrollUpBtn" onclick="window.scrollTo({ top: window.scrollY - 820, behavior: 'smooth' })"><i class="fa-solid fa-angle-up"></i></div>
+<!-- Start of Navbar --> 
     <nav>
         <a href="index.html" style="text-decoration: none; margin-top: 0;">
-        <img src="logo.png" alt="AutoBrowser" height="55" draggable="false">
+        <img src="icon.png" alt="AutoBrowser" height="40" draggable="false">
         </a>
+
+        <div class="dropdown">
+        <a class="dropdown-top-link">Latest <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-bar-down" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1 3.5a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 0 1h-13a.5.5 0 0 1-.5-.5M8 6a.5.5 0 0 1 .5.5v5.793l2.146-2.147a.5.5 0 0 1 .708.708l-3 3a.5.5 0 0 1-.708 0l-3-3a.5.5 0 0 1 .708-.708L7.5 12.293V6.5A.5.5 0 0 1 8 6"/>
+</svg></a>
+            <div class="dropdown-content">
+        <a href="releases.html">Releases</a><br><br>
+        <a href="news.html">News</a><br><br>
+        <a href="https://github.com/IsaacIo33/AutoBrowser/discussions">Discussions</a>
+            </div>
+        </div>
+
+
+        <div class="dropdown">
+            <a class="dropdown-top-link">Pull Requests <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-bar-down" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1 3.5a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 0 1h-13a.5.5 0 0 1-.5-.5M8 6a.5.5 0 0 1 .5.5v5.793l2.146-2.147a.5.5 0 0 1 .708.708l-3 3a.5.5 0 0 1-.708 0l-3-3a.5.5 0 0 1 .708-.708L7.5 12.293V6.5A.5.5 0 0 1 8 6"/>
+</svg></a>
+        <div class="dropdown-content">
+            <a href="https://github.com/IsaacIo33/AutoBrowser/tree/main#rules">Rules</a><br><br>
+            <a href="https://github.com/IsaacIo33/AutoBrowser/blob/main/CONTRIBUTING.md">CONTRIBUTING</a><br><br>
+            <a href="https://github.com/IsaacIo33/AutoBrowser/compare">New Pull Request</a><br><br>
+            <a href="https://github.com/IsaacIo33/AutoBrowser/blob/main/LICENSE">LICENSE</a>
+        </div>
+        </div>
+
         <a href="features.html">Features</a>
-        <a href="releases.html">Releases</a>
-        <a href="news.html">News</a>
-        <a href="download.html">Download</a>
+        <a href="download.html" class="activeMenuLink">Download</a>
+
     </nav>
+<script src="app.js" defer></script>
+<!-- End of Navbar --> 
+
+
+    <div class="screen" style="background-image: url(https://cdn.pixabay.com/photo/2026/02/06/14/56/geralt-blockchain-10107957_1280.jpg);">
+        <br>
+        <h1 style="font-size: 3rem;">Early-mid December Improvements</h1>
+        <!-- <img src="images/2026_10_27_0j9_Kleki.png" alt="Desktop Computer Monitor running AutoBrowser" height="500" draggable="false"><br> -->
+        <p>AutoBrowser was gotten many new Improvements in December such as LangTools being added, An Installer for windows (Not just a portable version), A new powerful Auto Updater, and many, many, many Bug Fixes.</p>
+        <!-- <button class="download" onclick="window.location.href='https://github.com/IsaacIo33/AutoBrowser/discussions/32'">Check the Announcement of Version 1.3.12.14.5</button> -->
+    </div>
+
+    <div class="screen" style="background-image: url(https://cdn.pixabay.com/photo/2026/02/06/14/56/geralt-blockchain-10107957_1280.jpg);">
+        <br>
+        <h1 style="font-size: 3rem;">November in <i>A</i>utoBrowser</h1>
+        <!-- <img src="images/2026_10_27_0j9_Kleki.png" alt="Desktop Computer Monitor running AutoBrowser" height="500" draggable="false"><br> -->
+        <p>In November, Sidebar page websites were renamed to Mini Sidebar Browsers, The control+click shortcut was added, Mini Sidebar Browser got a reload button, and much more! The Tab UI had the title and close button on different sides and the latest Version released in November was 1.0.8.10. On November 26, AutoBrowser switched to using MIT instead of no License. AutoBrowser was also redesigned many times in November. In November, AutoBrowser went from being a simple browser being made for fun as an advanced and powerful Web Browser. Many things also happened in December...</p>
+        <!-- <button class="download" onclick="window.location.href='https://github.com/IsaacIo33/AutoBrowser/discussions/32'">Check the Announcement of Version 1.3.12.14.5</button> -->
+    </div>
+
+
     <div class="screen" style="background-image: url(https://cdn.pixabay.com/photo/2026/02/06/14/56/geralt-blockchain-10107957_1280.jpg);">
         <br>
         <h1 style="font-size: 3rem;"><i>A</i>uto Updater: An all new way to update AutoBrowser</h1>
