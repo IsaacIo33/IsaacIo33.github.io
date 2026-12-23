@@ -16,6 +16,6 @@ document.addEventListener("scroll", () => {
 document.querySelector(".screen").style.opacity="100%";
 
 if (window.innerWidth < 1000){
-document.querySelector("nav").style.height="250px !important";
-document.querySelector("nav").style.flexDirection="column !important";
+document.querySelector("nav").style.height="250px";
+document.querySelector("nav").style.flexDirection="column";
 }
