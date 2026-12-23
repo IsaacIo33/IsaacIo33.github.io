@@ -18,4 +18,6 @@ document.querySelector(".screen").style.opacity="100%";
 if (window.innerWidth < 1000){
 document.querySelector("nav").style.height="250px";
 document.querySelector("nav").style.flexDirection="column";
+document.querySelector("nav").style.position="static";
+document.body.style.overflowX="hidden";
 }
