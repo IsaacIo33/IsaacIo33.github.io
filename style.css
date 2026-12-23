@@ -63,6 +63,7 @@ nav a:hover {
     border-radius: 50px;
     margin-left: 90vw;
     cursor:pointer;
+    display:none;
 }
 
 .scrollDownBtn {
@@ -74,6 +75,7 @@ nav a:hover {
     border-radius: 50px;
     margin-left: 90vw;
     cursor:pointer;
+    display:none;
 }
 
 .scrollUpBtn, .scrollDownBtn {
