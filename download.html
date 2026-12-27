@@ -60,7 +60,7 @@
             } else if (navigator.platform.toLowerCase().includes('win')) {
                 let portableOrInstaller = prompt('Would you like the Installer (Enter 0) or the portable version (Enter 1)?');
                 if (portableOrInstaller == 0){
-                    let confirmToUseInstaller = confirm("Are you sure you want to download the installer? It is Suggested that you use the portable version. (The Portable version is more stable)");
+                    let confirmToUseInstaller = confirm('Are you sure you want to download the installer? It is Suggested that you use the portable version. (The Portable version is more stable)');
                     if (confirmToUseInstaller){
                     window.location.href=windowsInstaller;
                     } else {
