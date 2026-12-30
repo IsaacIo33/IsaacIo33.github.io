@@ -56,9 +56,9 @@
         <h1 style="font-size: 3rem;">Download <i>A</i>utoBrowser</h1>
         
         <button class="download" onclick="
-            if (navigator.platform.toLowerCase().includes('linux') && !navigator.userAgentData.platform.toLowerCase().includes('android')){ 
+            if (navigator.platform.toLowerCase().includes('linux') && !navigator.userAgent.toLowerCase().includes('android')){ 
                 window.location.href=linuxPortable; 
-            } else if (navigator.userAgentData.platform.toLowerCase().includes('android')){
+            } else if (navigator.userAgent.toLowerCase().includes('android')){
                 window.location.href=android; 
             } else if (navigator.platform.toLowerCase().includes('win')) {
                 let portableOrInstaller = prompt('Would you like the Installer (Enter 0) or the portable version (Enter 1)?');
