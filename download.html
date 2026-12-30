@@ -54,9 +54,12 @@
     <div class="screen" style="background-image: url(https://cdn.pixabay.com/photo/2021/07/18/14/44/binary-6475780_1280.jpg);">
         <br>
         <h1 style="font-size: 3rem;">Download <i>A</i>utoBrowser</h1>
+        
         <button class="download" onclick="
-            if (navigator.platform.toLowerCase().includes('linux')){ 
+            if (navigator.platform.toLowerCase().includes('linux') && !navigator.userAgentData.platform.toLowerCase().includes('android')){ 
                 window.location.href=linuxPortable; 
+            } else if (navigator.userAgentData.platform.toLowerCase().includes('android')){
+                window.location.href=android; 
             } else if (navigator.platform.toLowerCase().includes('win')) {
                 let portableOrInstaller = prompt('Would you like the Installer (Enter 0) or the portable version (Enter 1)?');
                 if (portableOrInstaller == 0){
@@ -84,7 +87,7 @@
         <br><br>
         <button class="download" onclick="window.location.href=linuxPortable">Download for Linux (Portable .zip)</button>
         <br><br>
-        <button class="download" onclick="window.location.href=android">Download for Android</button>
+        <button class="download" onclick="window.location.href=android">Download for Android (APK)</button>
         <br><br>
 
 
