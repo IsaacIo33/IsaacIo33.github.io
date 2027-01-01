@@ -112,7 +112,7 @@ ul {
     margin:0;
     padding:0;
     background-image: linear-gradient(lightgray, rgb(216, 216, 216));
-    width:60vw;
+    width:90vw;
     display: flex;
     align-items: center;
     justify-content: center;
