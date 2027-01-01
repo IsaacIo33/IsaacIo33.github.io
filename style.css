@@ -112,14 +112,14 @@ ul {
     margin:0;
     padding:0;
     background-image: linear-gradient(lightgray, rgb(216, 216, 216));
-    width:90vw;
+    width:100vw;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    margin-left:20vw;
+    /*margin-left:20vw;*/
     padding:10px;
-    border-radius:20px;
+    /*border-radius:20px;*/
 }
 
 .tableRow {
